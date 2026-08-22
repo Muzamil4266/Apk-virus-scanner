@@ -53,4 +53,4 @@ Click **Choose APK to Scan**, select a `.apk` file, and watch the results stream
 
 ## License
 
-MIT
+PERSONAL USAGE ONLY
